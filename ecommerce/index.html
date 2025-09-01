@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exclusive — E‑commerce UI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+  <!-- Top promo bar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="row">
+        <span>Best deal of today stay here and more explore products..</span>
+        <a href="898">Shop Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header>
+    <div class="container nav">
+      <div class="brand">Stodio.TX</div>
+      <nav class="nav-links">
+        <a href="741">Home</a>
+        <a href="fourth.html">Products</a>
+        <a href="852">Contact</a>
+        <a href="fifth.html">About</a>
+        <a href="second.html">Sign Up</a> 
+        <a href="third.html">Sign in</a>
+      </nav>
+      <div class="nav-rt">
+        <div class="search">
+          <input type="text" placeholder="Search products…" />
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="icons">
+           
+          <i href="#"><i class=" fa-regular fa-heart"></i>
+          <i href="#"><i class="fa-regular fa-user"> </i>
+          <i href="#"><i class="fa-solid fa-cart-shopping"></i>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="main-grid">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h4>OUR PROUDUCTS-</h4>
+        <div class="side-list">
+          <a href="111"> Mobile Serieses <i class="fa-solid fa-chevron-right"></i></a>
+          <a href="222">Electronics <i class="fa-solid fa-chevron-right"></i></a>
+          <a href="333">Home & Lifestyle <i class="fa-solid fa-chevron-right"></i></a>
+          <a href="444"> Water Cloths <i class="fa-solid fa-chevron-right"></i></a>
+          <a href="555">Sports & Outdoor <i class="fa-solid fa-chevron-right"></i></a>
+          <a href="666">Baby's & Toys <i class="fa-solid fa-chevron-right"></i></a>
+          <a href="777">Groceries & Pets <i class="fa-solid fa-chevron-right"></i></a>
+          <a href="888">Health & Beauty <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+      </aside>
+
+      <!-- Hero -->
+      <section class="hero">
+        <div class="copy">
+          <span class="pill"><i class="fa-brands fa-moltyform"></i>Cabnit and Forms </span>
+          <h2>Buy one get one free <br/> off tokens </h2>
+          <p> any Products purchase get 60% discount each products.</p>
+          <a class="cta" href="#">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="imgwrap">
+          <img src="image33.jfif ">
+        </div>
+      </section>
+    </div>
+
+    <!-- Flash Sales -->
+    <div class="section"><span class="dot"></span><h3>Today's</h3></div>
+    <div class="section-title">
+      <h2>Life style..</h2>
+      <div class="timer" id="timer">
+        <div class="tbox"><div class="lbl">Days</div><div class="num" id="tDays">00</div></div>
+        <div class="tbox"><div class="lbl">Hours</div><div class="num" id="tHours">00</div></div>
+        <div class="tbox"><div class="lbl">Minutes</div><div class="num" id="tMins">00</div></div>
+        <div class="tbox"><div class="lbl">Seconds</div><div class="num" id="tSecs">00</div></div>
+      </div>
+    </div>
+
+    <div class="scroller">
+      <div class="navbtn">
+        <button id="prevFS"><i class="fa-solid fa-chevron-left"></i></button>
+        <button id="nextFS"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+      <div class="scroll-row" id="flashRow">
+        <!-- Cards (sample) -->
+        <div class="card">
+          <div class="card-img">
+            <img src="sofa set.jfif ">
+            <span class="badge">-40%</span>
+            <div class="wish"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="card-body">
+            <p class="card-title">sofa set</p>
+            <div class="price"><span class="now">$120</span><span class="was">$160</span></div>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> (88)</div>
+            <button class="add">Add To Cart</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">
+            <img src="computer.jfif" alt="keyboard">
+            <span class="badge">-35%</span>
+            <div class="wish"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="card-body">
+            <p class="card-title">gaming computer</p>
+            <div class="price"><span class="now">$960</span><span class="was">$1160</span></div>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i> (75)</div>
+            <button class="add">Add To Cart</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">
+            <img src="bike.jfif" alt="red headsets">
+            <span class="badge">-30%</span>
+            <div class="wish"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="card-body">
+            <p class="card-title">sport bike</p>
+            <div class="price"><span class="now">$370</span><span class="was">$420</span></div>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (12)</div>
+            <button class="add">Add To Cart</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">
+            <img src="cycle.jfif" alt="chair">
+            <span class="badge">-25%</span>
+            <div class="wish"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="card-body">
+            <p class="card-title">kids cycle</p>
+            <div class="price"><span class="now">$200</span><span class="was">$250</span></div>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (9)</div>
+            <button class="add">Add To Cart</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?q=80&w=800&auto=format&fit=crop" alt="camera">
+            <span class="badge">-18%</span>
+            <div class="wish"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="card-body">
+            <p class="card-title">Mirrorless Camera</p>
+            <div class="price"><span class="now">$720</span><span class="was">$880</span></div>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (201)</div>
+            <button class="add" href="">Add To Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:center;margin-top:12px">
+        <a class="cta" href="999">View All Products</a>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <div class="section" style="margin-top:26px"><span class="dot"></span><h3>Categories</h3></div>
+    <div class="section-title"><h2>Browse By Category</h2>
+      <div class="navbtn" style="position:static"><!-- placeholder for symmetry --></div>
+    </div>
+
+    <div class="cat-grid">
+    <a href="5632"> <div class="cat" ><i class="fa-solid fa-mobile"></i>Phone</div></a>
+    <a href="785"> <div class="cat"><i class="fa-regular fa-keyboard"></i>Computer</div></a> 
+    <a href="23465"> <div class="cat" ><i class="fa-regular fa-clock"></i>SmartWatch</div></a>
+    <a href="657354"><div class="cat" ><i class="fa-solid fa-camera"></i>Camera</div></a>
+    <a href="afdsd" ><div class="cat" ><i class="fa-solid fa-headphones"></i>HeadPhones</div></a>
+    <a href="gthh" > <div class="cat" ><i class="fa-solid fa-gamepad"></i>Gaming</div></a>
+    </div>
+
+ <!-- <.....this month.......> -->
+  <div class="section" style="margin-top:26px"><span class="dot"></span><h3>This month</h3></div>
+    <div class="section-title"><h2>Female categories</h2>
+      <div class="navbtn" style="position:static"><!-- placeholder for symmetry --></div>
+    </div>
+
+    <div class="scroller">
+      <div class="navbtn">
+        <button id="prevFS"><i class="fa-solid fa-chevron-left"></i></button>
+        <button id="nextFS"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+      <div class="scroll-row" id="flashRow">
+ <!-- Cards (sample) 2 -->
+        <div class="card">
+          <div class="card-img">
+            <img src="makeup.jfif">
+            <span class="badge">-85%</span>
+            <div class="wish"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="card-body">
+            <p class="card-title">beauty products</p>
+            <div class="price"><span class="now">$50</span><span class="was">$40</span></div>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> (88)</div>
+            <button class="add">Add To Cart</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">
+            <img src="lenga.jfif" alt="keyboard">
+            <span class="badge">-98%</span>
+            <div class="wish"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="card-body">
+            <p class="card-title">girl lenga</p>
+            <div class="price"><span class="now">$556</span><span class="was">$200</span></div>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i> (75)</div>
+            <button class="add">Add To Cart</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">
+            <img src="heels.jfif" alt="red headsets">
+            <span class="badge">-33%</span>
+            <div class="wish"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="card-body">
+            <p class="card-title">scout heels</p>
+            <div class="price"><span class="now">$250</span><span class="was">$459</span></div>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (12)</div>
+            <button class="add">Add To Cart</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">
+            <img src="watch.jfif" alt="chair">
+            <span class="badge">-10%</span>
+            <div class="wish"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="card-body">
+            <p class="card-title">gold watch</p>
+            <div class="price"><span class="now">$20</span><span class="was">$350</span></div>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (9)</div>
+            <button class="add">Add To Cart</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">
+            <img src="jewlure.jfif" alt="camera">
+            <span class="badge">-12%</span>
+            <div class="wish"><i class="fa-regular fa-heart"></i></div>
+          </div>
+          <div class="card-body">
+            <p class="card-title">Gold cute sets</p>
+            <div class="price"><span class="now">$520</span><span class="was">$680</span></div>
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (201)</div>
+           <button class="add">Add To Cart</button> 
+          </div>
+        </div>
+      </div>
+
+
+         <div style="display:flex;justify-content:center;margin-top:12px">
+        <a class="cta" href="999">View All Products</a>
+      </div>
+    </div>
+
+
+
+
+
+  <div class="section-header">
+    <span>Featured</span>
+    <h2>New Arrival</h2>
+  </div>
+
+  <div class="grid">
+    <!-- Left big card -->
+    <div class="left-card">
+      <img src="https://m.media-amazon.com/images/I/61IG46p-yHL._AC_SX679_.jpg" alt="PlayStation 5">
+      <div class="content">
+        <h3>PlayStation 5</h3>
+        <p>Black and White version of the PS5 coming out on sale.</p>
+        <a href="#">Shop Now</a>
+      </div>
+    </div>
+
+    <!-- Right side cards -->
+    <div class="right-grid">
+      <div class="small-card">
+        <img src="collection.jfif" alt="Women's Collections">
+        <div class="content">
+          <h3>Women's Collections</h3>
+          <p>Featured woman collections that give you another vibe.</p>
+          <a href="#">Shop Now</a>
+        </div>
+      </div>
+
+      <div class="small-card">
+        <img src="speakers.jfif" alt="Speakers">
+        <div class="content">
+          <h3>Speakers</h3>
+          <p>Amazon wireless speakers</p>
+          <a href="#">Shop Now</a>
+        </div>
+      </div>
+
+      <div class="small-card">
+        <img src="perfume.jfif" alt="Perfume">
+        <div class="content">
+          <h3>Perfume</h3>
+          <p>GUCCI INTENSEOUD EDP</p>
+          <a href="#">Shop Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+ <!-- footersite -->
+  <div class="hero-section">
+    <div class="hero-content">
+      <h1>Experience superior <br><span>skip tracing</span></h1>
+      <p>150+ data points per search.</p>
+      <a href="#" class="btn-primary">Get started</a>
+    </div>
+    <div class="hero-globe">
+      <!-- Placeholder for globe image -->
+      <img src="spaceship22.jpg " alt="Globe Graphic">
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-left">
+        <div class="logo">⚙️ skipmatrix</div>
+        <address>
+          20619 Torrence Chapel Rd<br />
+          Suite 110 #1040<br />
+          Cornelius, NC 28031<br />
+          United States
+        </address>
+        <p>Phone number: <a href="tel:18002011019">1-800-201-1019</a></p>
+        <p>Email: <a href="mailto:support@skipmatrix.com">support@skipmatrix.com</a></p>
+      </div>
+
+      <div class="footer-links">
+        <div class="column">
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Resources</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact us</a></li>
+          </ul>
+        </div>
+          <div class="column">
+  <h4>Social</h4>
+  <ul class="social-icons">
+    <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+    <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+    <li><a href="#"><i class="fab fa-linkedin-in"></i> LinkedIn</a></li>
+    <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+    <li><a href="#"><i class="fab fa-youtube"></i> YouTube</a></li>
+  </ul>
+</div>
+
+       
+        </div>
+        <div class="column">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Privacy policy</a></li>
+            <li><a href="#">Cookie policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Skipmatrix. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+
+
+  
+ <script src="java.js"></script>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
